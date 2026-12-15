@@ -1,0 +1,10 @@
+# Herramientas de laboratorio y análisis de datos
+pyserial>=3.5
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+
+# Utilidades de flasheo y autocompletado para MicroPython
+esptool>=4.7
+micropython-esp32-stubs
+micropython-rp2-stubs
